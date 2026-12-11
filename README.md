@@ -1,1 +1,1 @@
-![Arrakis em pixel art](assets/logo.svg)
+![Arrakis em pixel art](logo.svg)
